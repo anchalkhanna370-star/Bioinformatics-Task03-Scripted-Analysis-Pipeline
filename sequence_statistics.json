@@ -1,0 +1,9 @@
+[
+  {
+    "header": "NP_000509.1|HBB|Homo_sapiens|hemoglobin_subunit_beta",
+    "length_aa": 147,
+    "distinct_residue_types": 19,
+    "most_common_residue": "V",
+    "most_common_count": 18
+  }
+]

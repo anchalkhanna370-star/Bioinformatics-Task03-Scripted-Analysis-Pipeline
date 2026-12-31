@@ -1,0 +1,3 @@
+record	pattern	count	start_positions_1_based
+NP_000509.1|HBB|Homo_sapiens|hemoglobin_subunit_beta	H-x(2)-H	1	144
+NP_000509.1|HBB|Homo_sapiens|hemoglobin_subunit_beta	P-x(2)-P	0	None

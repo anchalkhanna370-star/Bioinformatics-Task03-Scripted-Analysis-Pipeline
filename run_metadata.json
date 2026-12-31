@@ -1,0 +1,18 @@
+{
+  "pipeline": "HBB scripted sequence analysis",
+  "run_time_utc": "2026-12-31T14:52:52.332691+00:00",
+  "input": "data/query_HBB_human.fasta",
+  "parameters": {
+    "allowed_alphabet": "20 standard amino-acid symbols",
+    "motifs": {
+      "H-x(2)-H": "H..H",
+      "P-x(2)-P": "P..P"
+    }
+  },
+  "steps": [
+    "FASTA validation",
+    "sequence statistics",
+    "amino-acid composition",
+    "simple motif scan"
+  ]
+}
